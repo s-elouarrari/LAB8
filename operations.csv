@@ -1,0 +1,4 @@
+CREATE_USER,Alice
+UPDATE_ROLE,Bob,Admin
+SEND_EMAIL,Charlie
+DELETE_TEMP,Cache
